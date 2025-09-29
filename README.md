@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header con foto y título -->
-<img src="https://via.placeholder.com/150x150/007ACC/FFFFFF?text=TU+FOTO" alt="Tu Foto de Perfil" width="150" height="150" style="border-radius:50%; border: 3px solid #007ACC;" />
+<img src="https://www.mediafire.com/view/9andposn2pesmu8/PHOTO-2025-04-11-21-49-30.jpg/file" alt="Foto de presentacion"/>
   
 # ¡Hola! Soy [NELSON COLMENAREZ] 👋
 **Desarrollador Junior | Apasionado por [FRONTEND, ej: Web Dev / Full-Stack] | Buscando mi primer rol en tech**
