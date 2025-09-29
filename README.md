@@ -3,8 +3,8 @@
 <!-- Header con foto y título -->
 <img src="https://via.placeholder.com/150x150/007ACC/FFFFFF?text=TU+FOTO" alt="Tu Foto de Perfil" width="150" height="150" style="border-radius:50%; border: 3px solid #007ACC;" />
   
-# ¡Hola! Soy [TU_NOMBRE] 👋
-**Desarrollador Junior | Apasionado por [TU_ESPECIALIDAD, ej: Web Dev / Full-Stack] | Buscando mi primer rol en tech**
+# ¡Hola! Soy [NELSON COLMENAREZ] 👋
+**Desarrollador Junior | Apasionado por [FRONTEND, ej: Web Dev / Full-Stack] | Buscando mi primer rol en tech**
 
 Soy un programador entusiasta con bases sólidas en [lenguajes clave, ej: JavaScript, Python, HTML/CSS]. Me encanta resolver problemas reales y aprender tecnologías nuevas. ¡Estoy emocionado por unirme a un equipo donde pueda contribuir y crecer!
 
